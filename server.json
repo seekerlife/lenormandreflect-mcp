@@ -1,0 +1,25 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.lenormandreflect/lenormand-mcp",
+  "title": "Lenormand Reflect",
+  "description": "36-card Lenormand meanings, ordered combinations, spreads & multi-day matter reflection threads.",
+  "websiteUrl": "https://lenormandreflect.com/en",
+  "repository": {
+    "url": "https://github.com/seekerlife/lenormandreflect-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://lenormandreflect.com/icons/icon-512.png",
+      "mimeType": "image/png",
+      "sizes": ["512x512"]
+    }
+  ],
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://lenormandreflect.com/mcp"
+    }
+  ]
+}
